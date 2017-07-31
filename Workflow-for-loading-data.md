@@ -5,4 +5,5 @@ In our server, we have all of the dependencies installed like [this](https://git
 
 Then, modify [config.py](https://github.com/american-art/aac-alignment/blob/master/auto_workflow/config.py) and [path.sh](https://github.com/american-art/aac-alignment/blob/master/auto_workflow/paths.sh) to your own settings. For each museum, you need to update corresponding `workflow_config_xxx.py` file.
 
-Finally, follow the steps in `Applying models on development triple store` of `Workflow execution` to let Karma model data and import them into development version of triple store which can be used to check if the Karma outputs (of format and content) are correct.
+Finally, follow the steps in `Applying models on development triple store` of `Workflow execution` to apply Karma models to data and import them into development version of triple store which can be used to check if the Karma outputs (of format and content) are correct.
+There's NO need to invoke `remote_auto_update_pro.sh` which used for Github synchronization and production version data uploading.
