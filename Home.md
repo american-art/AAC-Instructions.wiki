@@ -14,4 +14,4 @@ Instructions for Building the American Art Dataset
 
 1. [[Mapping Rules]]
 
-1. [[Workflow for loading data Workflow]]
+1. [[Workflow for loading data]]
