@@ -12,6 +12,6 @@ Instructions for Building the American Art Dataset
 
 1. [[Setting up Python Scripts]]
 
-1. [[Mapping Rules Mapping Rules]]
+1. [[Mapping Rules]]
 
 1. [[Workflow for loading data Workflow]]
