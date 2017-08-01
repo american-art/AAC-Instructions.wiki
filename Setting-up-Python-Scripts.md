@@ -4,4 +4,4 @@ These Python functions are available in the `AAC-Alignment` repository and they 
 
 [[images/karma.png|center|frame|Karma]]
 
-Copy all files from [AAC-Alignment/karma/python](https://github.com/american-art/aac-alignment/tree/master/karma/python) repository to your `karma-home\python` folder.
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **Copy all files from [AAC-Alignment/karma/python](https://github.com/american-art/aac-alignment/tree/master/karma/python) repository to your `karma-home\python` folder.**
