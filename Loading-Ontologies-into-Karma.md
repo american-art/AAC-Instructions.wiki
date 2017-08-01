@@ -1,4 +1,4 @@
-All Museum datasets are models using the following Ontologies:
+All Museum datasets are modeled using the following Ontologies:
 * CIDOC-CRM
 * FOAF
 * SKOS
