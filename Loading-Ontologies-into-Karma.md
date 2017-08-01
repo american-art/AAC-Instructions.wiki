@@ -7,4 +7,4 @@ To use these Ontologies in Karma, they need to be copies into your `preloaded-on
 
 [[images/karma.png|center|frame|Karma]]
 
-Copy all files from [AAC-Alignment/karma/preloaded-ontologies](https://github.com/american-art/aac-alignment/tree/master/karma/preloaded-ontologies) repository to your `karma-home\preloaded-ontologies` folder.
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Copy all files from [AAC-Alignment/karma/preloaded-ontologies](https://github.com/american-art/aac-alignment/tree/master/karma/preloaded-ontologies) repository to your `karma-home\preloaded-ontologies` folder.
