@@ -3,7 +3,7 @@ All Museum datasets are modeled using the following Ontologies:
 * FOAF
 * SKOS
 
-To use these Ontologies in Karma, they need to be copies into your `preloaded-ontologies` folder of your Karma Home. Karma home is usually your `{user.home}\karma`. You can also see your current Karma home in the footer of your Karma User Interface.
+To use these Ontologies in Karma, they need to be copies into the `preloaded-ontologies` folder of your Karma Home. Karma home is usually your `{user.home}\karma`. You can also see your current Karma home in the footer of your Karma User Interface.
 
 [[images/karma.png|center|frame|Karma]]
 
