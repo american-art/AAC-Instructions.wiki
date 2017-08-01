@@ -1,5 +1,3 @@
-# Loading Ontologies into Karma
-
 All Museum datasets are models using the following Ontologies:
 * CIDOC-CRM
 * FOAF
