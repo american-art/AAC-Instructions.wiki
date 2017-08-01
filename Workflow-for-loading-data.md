@@ -1,4 +1,4 @@
-Now you can use your Karma models to modeling data automatically in a large dataset.
+Now you can use your Karma models to model data automatically in a large dataset.
 All the workflow files are under https://github.com/american-art/aac-alignment/tree/master/auto_workflow.
 
 In our server, we have all of the dependencies installed like [this](https://github.com/american-art/aac-alignment/wiki/Workflow-setup-and-usage), though you don't need to do all of those (`Prerequisites` & `Workflow execution` are must). But at least, you need to install `Apache Hadoop`, `Apache Spark` and `Apache Jena Fuseki`, you also need to compile `karma-spark`.
